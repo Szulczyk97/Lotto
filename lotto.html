@@ -1,0 +1,178 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Lotto - gra w losowanie liczb i wygrywanie ogromnych pieniędzy."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-13/lotto"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 13"/>
+      		<meta property="og:description" content="Gra w Lotto"/>
+      		<meta property="og:image" content="../favicon-512x512.webp"/>
+
+			<title>Gra w Lotto</title>
+			<link rel="stylesheet" href="./css_lotto/lotto.css"/>
+			<link rel="apple-touch-icon" sizes="180x180" href="../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../favicon.ico"/>
+			<script src="./skrypty_lotto/jquery.js" defer></script>
+			<script type="text/javascript" src="./skrypty_lotto/lotto.js" defer></script>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek">Zagraj w Lotto</div>
+
+					<div id="ile">Wybierz <u>5 liczb</u> i sprawdź, czy wygrałeś okrągłe <b>500 milionów złotych</b>!</div>
+
+					<div>
+						<div id="liczby">
+							<table cellspacing="1" cellpadding="1" border>
+								<tbody>
+									<tr>
+										<td><input type="button" value="1" id="jeden" class="przycisk dodaj"/></td>
+										<td><input type="button" value="2" id="dwa" class="przycisk dodaj"/></td>
+										<td><input type="button" value="3" id="trzy" class="przycisk dodaj"/></td>
+										<td><input type="button" value="4" id="cztery" class="przycisk dodaj"/></td>
+										<td><input type="button" value="5" id="piec" class="przycisk dodaj"/></td>
+										<td><input type="button" value="6" id="szesc" class="przycisk dodaj"/></td>
+										<td><input type="button" value="7" id="siedem" class="przycisk dodaj"/></td>
+										<td><input type="button" value="8" id="osiem" class="przycisk dodaj"/></td>
+										<td><input type="button" value="9" id="dziewiec" class="przycisk dodaj"/></td>
+										<td><input type="button" value="10" id="dziesiec" class="przycisk dodaj"/></td>
+										<td><input type="button" value="11" id="jedynascie" class="przycisk dodaj"/></td>
+										<td><input type="button" value="12" id="dwanascie" class="przycisk dodaj"/></td>
+										<td><input type="button" value="13" id="trzynascie" class="przycisk dodaj"/></td>
+										<td><input type="button" value="14" id="czternascie" class="przycisk dodaj"/></td>
+										<td><input type="button" value="15" id="pietnascie" class="przycisk dodaj"/></td>
+										<td><input type="button" value="16" id="szesnascie" class="przycisk dodaj"/></td>
+										<td><input type="button" value="17" id="siedemnascie" class="przycisk dodaj"/></td>
+										<td><input type="button" value="18" id="osiemnascie" class="przycisk dodaj"/></td>
+										<td><input type="button" value="19" id="dziewietnascie" class="przycisk dodaj"/></td>
+										<td><input type="button" value="20" id="dwadziescia" class="przycisk dodaj"/></td>
+									</tr>
+									<tr>
+										<td><input type="button" value="21" id="dwajeden" class="przycisk dodaj"/></td>
+										<td><input type="button" value="22" id="dwadwa" class="przycisk dodaj"/></td>
+										<td><input type="button" value="23" id="dwatrzy" class="przycisk dodaj"/></td>
+										<td><input type="button" value="24" id="dwacztery" class="przycisk dodaj"/></td>
+										<td><input type="button" value="25" id="dwapiec" class="przycisk dodaj"/></td>
+										<td><input type="button" value="26" id="dwaszesc" class="przycisk dodaj"/></td>
+										<td><input type="button" value="27" id="dwasiedem" class="przycisk dodaj"/></td>
+										<td><input type="button" value="28" id="dwaosiem" class="przycisk dodaj"/></td>
+										<td><input type="button" value="29" id="dwadziewiec" class="przycisk dodaj"/></td>
+										<td><input type="button" value="30" id="trzydziesci" class="przycisk dodaj"/></td>
+										<td><input type="button" value="31" id="trzyjeden" class="przycisk dodaj"/></td>
+										<td><input type="button" value="32" id="trzydwa" class="przycisk dodaj"/></td>
+										<td><input type="button" value="33" id="trzytrzy" class="przycisk dodaj"/></td>
+										<td><input type="button" value="34" id="trzycztery" class="przycisk dodaj"/></td>
+										<td><input type="button" value="35" id="trzypiec" class="przycisk dodaj"/></td>
+										<td><input type="button" value="36" id="trzyszesc" class="przycisk dodaj"/></td>
+										<td><input type="button" value="37" id="trzysiedem" class="przycisk dodaj"/></td>
+										<td><input type="button" value="38" id="trzyosiem" class="przycisk dodaj"/></td>
+										<td><input type="button" value="39" id="trzydziewiec" class="przycisk dodaj"/></td>
+										<td><input type="button" value="40" id="czterdziesci" class="przycisk dodaj"/></td>
+									</tr>
+									<tr>
+										<td><input type="button" value="41" id="czteryjeden" class="przycisk dodaj"/></td>
+										<td><input type="button" value="42" id="czterydwa" class="przycisk dodaj"/></td>
+										<td><input type="button" value="43" id="czterytrzy" class="przycisk dodaj"/></td>
+										<td><input type="button" value="44" id="czterycztery" class="przycisk dodaj"/></td>
+										<td><input type="button" value="45" id="czterypiec" class="przycisk dodaj"/></td>
+										<td><input type="button" value="46" id="czteryszesc" class="przycisk dodaj"/></td>
+										<td><input type="button" value="47" id="czterysiedem" class="przycisk dodaj"/></td>
+										<td><input type="button" value="48" id="czteryosiem" class="przycisk dodaj"/></td>
+										<td><input type="button" value="49" id="czterydziewiec" class="przycisk dodaj"/></td>
+										<td><input type="button" value="50" id="piecdziesiat" class="przycisk dodaj"/></td>
+										<td><input type="button" value="51" id="piecjeden" class="przycisk dodaj"/></td>
+										<td><input type="button" value="52" id="piecdwa" class="przycisk dodaj"/></td>
+										<td><input type="button" value="53" id="piectrzy" class="przycisk dodaj"/></td>
+										<td><input type="button" value="54" id="pieccztery" class="przycisk dodaj"/></td>
+										<td><input type="button" value="55" id="piecpiec" class="przycisk dodaj"/></td>
+										<td><input type="button" value="56" id="piecszesc" class="przycisk dodaj"/></td>
+										<td><input type="button" value="57" id="piecsiedem" class="przycisk dodaj"/></td>
+										<td><input type="button" value="58" id="piecosiem" class="przycisk dodaj"/></td>
+										<td><input type="button" value="59" id="piecdziewiec" class="przycisk dodaj"/></td>
+										<td><input type="button" value="60" id="szescdziesiat" class="przycisk dodaj"/></td>
+									</tr>
+									<tr>
+										<td><input type="button" value="61" id="szescjeden" class="przycisk dodaj"/></td>
+										<td><input type="button" value="62" id="szescdwa" class="przycisk dodaj"/></td>
+										<td><input type="button" value="63" id="szesctrzy" class="przycisk dodaj"/></td>
+										<td><input type="button" value="64" id="szesccztery" class="przycisk dodaj"/></td>
+										<td><input type="button" value="65" id="szescpiec" class="przycisk dodaj"/></td>
+										<td><input type="button" value="66" id="szescszesc" class="przycisk dodaj"/></td>
+										<td><input type="button" value="67" id="szescsiedem" class="przycisk dodaj"/></td>
+										<td><input type="button" value="68" id="szescosiem" class="przycisk dodaj"/></td>
+										<td><input type="button" value="69" id="szescdziewiec" class="przycisk dodaj"/></td>
+										<td><input type="button" value="70" id="siedemdziesiat" class="przycisk dodaj"/></td>
+										<td><input type="button" value="71" id="siedemjeden" class="przycisk dodaj"/></td>
+										<td><input type="button" value="72" id="siedemdwa" class="przycisk dodaj"/></td>
+										<td><input type="button" value="73" id="siedemtrzy" class="przycisk dodaj"/></td>
+										<td><input type="button" value="74" id="siedemcztery" class="przycisk dodaj"/></td>
+										<td><input type="button" value="75" id="siedempiec" class="przycisk dodaj"/></td>
+										<td><input type="button" value="76" id="siedemszesc" class="przycisk dodaj"/></td>
+										<td><input type="button" value="77" id="siedemsiedem" class="przycisk dodaj"/></td>
+										<td><input type="button" value="78" id="siedemosiem" class="przycisk dodaj"/></td>
+										<td><input type="button" value="79" id="siedemdziewiec" class="przycisk dodaj"/></td>
+										<td><input type="button" value="80" id="osiemdziesiat" class="przycisk dodaj"/></td>
+									</tr>
+									<tr>
+										<td><input type="button" value="81" id="osiemjeden" class="przycisk dodaj"/></td>
+										<td><input type="button" value="82" id="osiemdwa" class="przycisk dodaj"/></td>
+										<td><input type="button" value="83" id="osiemtrzy" class="przycisk dodaj"/></td>
+										<td><input type="button" value="84" id="osiemcztery" class="przycisk dodaj"/></td>
+										<td><input type="button" value="85" id="osiempiec" class="przycisk dodaj"/></td>
+										<td><input type="button" value="86" id="osiemszesc" class="przycisk dodaj"/></td>
+										<td><input type="button" value="87" id="osiemsiedem" class="przycisk dodaj"/></td>
+										<td><input type="button" value="88" id="osiemosiem" class="przycisk dodaj"/></td>
+										<td><input type="button" value="89" id="osiemdziewiec" class="przycisk dodaj"/></td>
+										<td><input type="button" value="90" id="dziewiedziesiat" class="przycisk dodaj"/></td>
+										<td><input type="button" value="91" id="dziewiecjeden" class="przycisk dodaj"/></td>
+										<td><input type="button" value="92" id="dziewiecdwa" class="przycisk dodaj"/></td>
+										<td><input type="button" value="93" id="dziewiectrzy" class="przycisk dodaj"/></td>
+										<td><input type="button" value="94" id="dziewieccztery" class="przycisk dodaj"/></td>
+										<td><input type="button" value="95" id="dziewiecpiec" class="przycisk dodaj"/></td>
+										<td><input type="button" value="96" id="dziewiecszesc" class="przycisk dodaj"/></td>
+										<td><input type="button" value="97" id="dziewiecsiedem" class="przycisk dodaj"/></td>
+										<td><input type="button" value="98" id="dziewiecosiem" class="przycisk dodaj"/></td>
+										<td><input type="button" value="99" id="dziewiecdziewiec" class="przycisk dodaj"/></td>
+										<td><input type="button" value="100" id="sto" class="przycisk dodaj"/></td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+						<div id="zatwierdzenie">
+							<i>Wybrane liczby:</i>
+							<ol>
+								<div class="ustaw" id="pierwsza"><li>-</li></div>
+								<div class="ustaw" id="druga"><li>-</li></div>
+								<div class="ustaw" id="trzecia"><li>-</li></div>
+								<div class="ustaw" id="czwarta"><li>-</li></div>
+								<div class="ustaw" id="piata"><li>-</li></div>
+							</ol>
+							<input type="button" value="Zatwierdź liczby" id="zatwierdz" autocomplete="off" disabled/>
+						</div>
+					</div>
+					
+					<div id="podsumowanie">
+						<input type="button" value="Sprawdź wyniki losowania!" id="wyniki"/><br/>
+						<div id="jakie_wyniki"><i>Wyniki losowania:</i><br/>
+							<span id="numer_jeden"></span><span id="numer_dwa"></span><span id="numer_trzy"></span><span id="numer_cztery"></span><span id="numer_piec"></span>
+						</div>
+					</div>
+
+					<div id="kule">
+						<div id="kula_jeden" class="kula"></div>
+						<div id="kula_dwa" class="kula"></div>
+						<div id="kula_trzy" class="kula"></div>
+						<div id="kula_cztery" class="kula"></div>
+						<div id="kula_piec" class="kula"></div>
+					</div>
+					
+					<div id="stopka">&copy; 2025 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+			</body>
+	</html>
