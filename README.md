@@ -1,13 +1,13 @@
 # ***[Projekt Lotto](https://szulczyk.pl/projekt-13/lotto)***
 
 ## 🖼️ ***Zrzuty ekranu***
-![Obrazek 1](.github/ss1.webp)
+![Obrazek 1](dokumentacja/zrzuty-ekranu/ss1.webp)
 
-![Obrazek 2](.github/ss6.webp)
+![Obrazek 2](dokumentacja/zrzuty-ekranu/ss6.webp)
 
-![Obrazek 3](.github/ss8.webp)
+![Obrazek 3](dokumentacja/zrzuty-ekranu/ss8.webp)
 
-![Obrazek 4](.github/ss10.webp)
+![Obrazek 4](dokumentacja/zrzuty-ekranu/ss10.webp)
 
 <br/>
 
